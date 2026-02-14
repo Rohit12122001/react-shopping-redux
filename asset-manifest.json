@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-shopping-redux/static/css/main.b79b94df.css",
+    "main.js": "/react-shopping-redux/static/js/main.f196dd00.js",
+    "index.html": "/react-shopping-redux/index.html",
+    "main.b79b94df.css.map": "/react-shopping-redux/static/css/main.b79b94df.css.map",
+    "main.f196dd00.js.map": "/react-shopping-redux/static/js/main.f196dd00.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b79b94df.css",
+    "static/js/main.f196dd00.js"
+  ]
+}
